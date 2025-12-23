@@ -3,7 +3,7 @@ import mediapipe as mp
 import math
 import os
 
-NOMBRE_VIDEO_ENTRADA = 'Isa.mov' 
+NOMBRE_VIDEO_ENTRADA = 'VIDEO.mov' 
 NOMBRE_VIDEO_SALIDA = 'EmpatIA_Resultado.mp4'
 
 mp_drawing = mp.solutions.drawing_utils
